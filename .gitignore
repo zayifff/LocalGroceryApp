@@ -1,0 +1,54 @@
+    # ==========================================
+# Eclipse + JavaFX + SceneBuilder .gitignore
+# ==========================================
+
+# --- Eclipse project metadata ---
+.classpath
+.project
+.settings/
+
+# --- Build output folders ---
+bin/
+build/
+out/
+target/
+dist/
+
+# --- Java compiled files ---
+*.class
+*.jar
+*.war
+*.ear
+
+# --- Logs and temporary files ---
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# --- Scene Builder temporary files ---
+*.fxml~
+*.css~
+*.bak
+*.tmp~
+
+# --- JavaFX Cache or Backups ---
+*.css#
+*#*.fxml#
+
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- OneDrive / Office temporary sync files ---
+~$*
+*.lnk
+
+# --- Environment or private credentials ---
+.env
+*.key
+*.pem
+*.crt

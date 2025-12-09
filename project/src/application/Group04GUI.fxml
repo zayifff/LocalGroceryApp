@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane fx:id="stackpane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.Group04GUIController">
+   <children>
+      <!-- Background Image -->
+      <ImageView fitHeight="600.0" fitWidth="1000.0">
+         <image>
+            <Image url="@../../../../OneDrive/Masaüstü/pngs/greengrocier.jpg" />
+         </image>
+      </ImageView>
+
+      <!-- Login Form Container -->
+      <VBox alignment="CENTER" spacing="20">
+         <Label text="WELCOME!!" textFill="#fc8888">
+            <font>
+               <Font name="System Bold" size="35.0" />
+            </font>
+         </Label>
+
+         <Label text="Access your account" textFill="#ebabab">
+            <font>
+               <Font size="28.0" />
+            </font>
+         </Label>
+
+         <!-- Centered VBox for Username and Password -->
+         <VBox alignment="CENTER" spacing="10">
+            <StackPane alignment="CENTER">
+               <TextField fx:id="usernameField" prefHeight="34.0" prefWidth="250.0" promptText="Username" text="Username">
+                  <font>
+                     <Font name="System Bold" size="14.0" />
+                  </font>
+               </TextField>
+            </StackPane>
+
+            <StackPane alignment="CENTER">
+               <PasswordField fx:id="passwordField" prefHeight="26.0" prefWidth="250.0" promptText="Password" text="Password">
+                  <font>
+                     <Font size="14.0" />
+                  </font>
+               </PasswordField>
+            </StackPane>
+         </VBox>
+
+         <Label fx:id="loginErrorLabel" text="" visible="false" />
+
+         <ToggleButton fx:id="loginButton" onAction="#onLoginButtonClicked" prefHeight="34.0" prefWidth="150.0" style="-fx-background-color: #3d6076;" text="Login" textFill="#fffffff7">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </ToggleButton>
+
+         <ToggleButton fx:id="signupButton" onAction="#onSignupButtonClicked" prefHeight="34.0" prefWidth="150.0" style="-fx-background-color: #3d6076;" text="Sign Up" textFill="WHITE">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </ToggleButton>
+
+         <Hyperlink fx:id="forgotPassword" text="Forgot Password ?" />
+
+         <ChoiceBox fx:id="UserTypeChoiceBox" prefWidth="150.0" />
+      </VBox>
+   </children>
+</StackPane>

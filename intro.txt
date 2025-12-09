@@ -1,0 +1,31 @@
+Instructions
+Make sure you have these following applications installed:
+
+- Java compiler (such as Eclipse)
+- Required Database Software (such as MySQL)
+- Some dependencies and libraries. (such as jBCrypt, mysql-connector-j-8.2.0, javafx-sdk-21.0.1, etc..)
+
+Installation Steps
+
+- Navigate to the Application Directory:
+	Open a terminal or command prompt.
+	Navigate to the project directory.
+
+- Configure the database:
+	Start your database on MySql.
+	Create a new database for the application.
+	Import any initial data or schema if provided.
+
+- Run the Application:
+	Start the Application
+
+- Accessing the Application
+	Open the Login Interface:
+		Access the application via [method of access] (a web browser at http://localhost:3306).
+	Login or Register:
+		Register as a new customer if you don't have an account.
+
+- Using the Application
+	As a Customer: Browse products, add items to the shopping cart, buy what you want, and check out.
+	As a Carrier: Manage deliveries and update delivery statuses.
+	As an Owner: Add, remove, or update products, and manage carriers.
